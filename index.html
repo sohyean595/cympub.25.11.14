@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>초여명</title>
+    <!-- 파비콘 -->
+     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+     <!-- 리셋 -->
+    <link rel="stylesheet" href="css/reset.css">
+    <!-- 제이쿼리 -->
+    <link rel="stylesheet" href="css/jquery.fullPage.css">
+    <!-- 슬라이더 -->
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <!--심플바-->
+    <link rel="stylesheet" href="https://unpkg.com/simplebar@latest/dist/simplebar.css"/>
+
+    <!-- 메인 css -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/common.css">
+
+    <!---------- 문서 로딩 후 -->
+    <!-- 제이쿼리 -->
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!--스와이퍼-->
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!--심플바-->
+    <script defer src="https://unpkg.com/simplebar@latest/dist/simplebar.min.js"></script>
+    
+    <!--메인 자바스크립트-->
+    <script defer src="js/main.js"></script>
+</head>
+<body >
+    <div id="wrap">
+<!-- ---------------------------------헤더 -->
+<header id="header">
+            <div class="inner">
+                
+                <div class="logo">
+                    <h1>
+                        <a href="index.html">
+                            <img src="../images/logo.png" alt="로고">
+                        </a>    
+                    </h1>
+                </div>
+
+                <nav>
+                    <ul class="gnb">
+                        <li><a href="info.html">회사소개</a></li>
+                        <li><a href="book.html">책</a></li>
+                        <li><a href="archive.html">자료실</a></li>
+                        <li><a href="news.html">소식</a></li>
+                        <li><a href="contact.html">문의</a></li>
+                    </ul>
+
+                    <ul class="sub_gnb">
+                        <li class="submenu-col">
+                            </li>
+                        <li class="submenu-col book">
+                            <ul class="book">
+                                <li><a href="book_bookinfo.html">작품소개</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col ">
+                            <ul class="archive">
+                                <li><a href="archive_source.html">지원자료</a></li>
+                                <li><a href="archive_xcard.html">X카드</a></li>
+                                <li><a href="archive_play.html">플레이세트</a></li>
+                                <li><a href="archive_errata.html">정오표</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col news">
+                            <ul class="news">
+                                <li><a href="news_event.html">행사</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col ">
+                            <ul class="contact">
+                                <li><a href="contact_guide.html">2차가이드라인</a></li>
+                                <li><a href="contact_ask.html">고객문의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="utility">
+                    <div class="search">
+                        <button><img src="../images/search_icon.svg" alt="검색"></button>
+                    </div>
+                    <div class="shop">
+                        <a href="https://www.rpgstore.kr/" target="_blank" rel="noopener noreferrer"><img src="../images/store_icon.svg" alt="스토어">스토어</a>
+                    </div>
+                    <div class="hamburger-menu">
+                        <button class="hamburger-button">
+                            <span class="line"></span>
+                            <span class="line"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+<!-- ---------------------------------메인비주얼 -->
+
+        <div id="mv">
+            <div class="inner">
+                <div class="mv_txt">
+                    <p><span>초여명</span>은<br>
+                    일상에서 경험할 수 없는 <span>모험</span>을<br>
+                    여러분께 <span>선물</span>합니다</p>
+                </div>
+            </div>
+        </div>
+
+<!-- ---------------------------------인포1 -->
+
+        <div id="info1" class="section">
+            <div class="inner">
+                <div class="info1_title">
+                    <h2>초여명의 출간들</h2>
+                    <h3><span>초여명</span>이 선보이는 새로운 세계</h3>
+                    <p>유혈낭자한 액션, 절절한 사랑이야기, 신비로운 판타지<br>
+                    일상에서 경험할 수 없는 모험을 선물합니다</p>
+                </div>
+            </div>
+            <div class="info1_li swiper">
+                <ul class="swiper-wrapper">
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s1.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s1o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>어둠 속의 칼날</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s2.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s2o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>피아스코 컴패니언</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s3.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s3o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>크툴루의 부름</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s4.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s4o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>첫 번째 어둠</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s5.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s5o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>니알라토텝의 가면들</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s6.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s6o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>스타크로스드</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s7.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s7o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>피아스코</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s8.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s8o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>은검의 스텔라나이츠</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class=" info1_img swiper-slide">
+                        <a href="#">
+                            <div class="card">
+                                <div class="info1_img">
+                                    <img src="./images/s9.png" alt="배경이미지">
+                                </div>
+                                <div>
+                                    <img src="./images/s9o.png" alt="오브젝트">
+                                </div>
+                            </div>
+                            <div class="info1_txt">
+                                <p>잘로즈니 사중주</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+<!-- ---------------------------------인포2 -->
+
+        <div id="info2" class="section">
+            <div class="info2_li swiper">
+                <ul class="swiper-wrapper">
+                    <li class=" info2_1 swiper-slide">
+                        <div class="inner">
+                            <div class="info2_left">
+                                <div class="video">
+                                    <iframe src="https://www.youtube.com/embed/g7Hc3_5u7fs?autoplay=1&mute=1" title="두 사람만의 탈출극 RPG: 언성 듀엣" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                            <div class="info2_right">
+                                <p class="subtitle">언성듀엣</p>
+                                <h2>이것은 <span>둘</span> 만의 <span>탈출극</span></h2>
+                                <p class="txt1">두 사람이 만들어 나가는 두 사람만의 이야기!</p>
+                                <p class="txt2">이계에 빨려들어간 두 사람, 바인더와 시프터가<br>이계에 오염되어가면서도 어떻게든 함께 탈출한다는 이야기</p>
+                                <p class="txt3">약속해 줘, 절대로 이 손을 놓지 않겠다고</p>
+                                <div class="btn_more"><a href="#">자세히 보기</a></div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class=" info2_2 swiper-slide">
+                        <div class="inner">
+                            <div class="info2_left">
+                                <div class="video">
+                                    <iframe src="https://www.youtube.com/embed/rpuojlLTKCU" title="은검의 스텔라나이츠 (2020)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                            <div class="info2_right">
+                                <p class="subtitle">은검의 스텔라나이츠</p>
+                                <h2><span>소원</span>이 있다면, <span>검</span>을 들라</h2>
+                                <p class="txt1">어느 세계, 아셀트레이. 그곳을 노리는 별을 먹는자</p>
+                                <p class="txt2">별의 기사, 스텔라나이트가 되어,<br>
+                                    세상에 둘도 없는 파트너와 같은 소원을 품고서<br>
+                                    함께 자신의 일상과 세계를 지켜나가는 이야기</p>
+                                <p class="txt3">두 사람의 소원, 승리로써 증명하라</p>
+                                <div class="btn_more"><a href="#">작품 자세히 보기</a></div>
+                            </div>
+                        </div>
+                    </li> 
+                </ul>  
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"> <img src="/images/arrow_left.svg" alt="화살표"></div>
+                <div class="swiper-button-next"> <img src="/images/arrow_right.svg" alt="화살표"></div>
+            </div>
+        </div>
+
+
+<!-- ---------------------------------뉴스 -->
+
+        <div id="news" class="section">
+            <div class="inner">
+                <div class="news_title">
+                    <h2>초여명의 소식들</h2>
+                    <h3><span>다함께</span> 즐겁게 어울리며</h3>
+                    <p>많은 사람들이 놀이를 즐길 수 있는 세계를 만드는 초여명의 활동들을 소개합니다</p>
+                </div>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <div>
+                                <img src="/images/news_1.jpg" alt="뉴스">
+                            </div>
+                            <div class="news_text">
+                                <h2>초여명 컨벤션 2019</h2>
+                                <p>초여명의 독자 여러분을 위한 행사가 마무리 되었습니다.<br>
+                                초여명 특별부스, 팬 창작 부스와<br>
+                                피아스코의 저자 제이슨 모닝스타의 강연을 살펴보세요.</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div>
+                                <img src="/images/news_2.jpg" alt="뉴스">
+                            </div>
+                            <div class="news_text">
+                                <h2>제 1회 크툴루의 부름 시나리오 공모전</h2>
+                                <p>30편의 응모작 중,<br>
+                                독창적이고 흥미로운 설정과 캐릭터,<br>
+                                전개를 보여준 수상작을 발표합니다.</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+<!-- ---------------------------------푸터 데코 -->
+        <div id="footerdeco"></div>
+
+<!-- ---------------------------------푸터 -->
+
+        <footer id="footer">
+            <div class="inner">
+                <address>
+                    <ul>
+                        <li>서울특별시 중구 소공로 35 101-2004</li>
+                        <li>우편번호 04632</li>
+                        <li>전화번호 02-598-6394</li>
+                        <li>info@cympub.kr</li>
+                    </ul>
+                </address>
+                <div class="sns">
+                    <div class="twt">
+                        <a href="http://www.twitter.com/cympub" target="_blank">
+                            <img src="images/twitter.svg" alt="sns">
+                        </a>
+                    </div>
+                    <div class="facebook">
+                        <a href="http://www.facebook.com/cympub" target="_blank">
+                            <img src="images/facebook.svg" alt="sns">
+                        </a>
+                    </div>
+                </div>
+                <div class="copy">
+                    Copyright © 2025 도서출판 초여명
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

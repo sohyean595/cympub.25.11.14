@@ -1,0 +1,71 @@
+@charset "utf-8";
+
+.sub_mv {height: 30vh; position: relative;}
+
+.sub_main {background: #f9f9f9; padding: 150px 0 100px;}
+
+@media (max-width: 800px) {
+.sub_main {background: #f9f9f9; padding: 80px 0 70px;}
+}
+
+.sub_main h2 {font-size: 4rem; position: relative; padding-top: 30px;display: inline-block; }
+.sub_main h2::before {
+    content: ''; 
+    display: block; 
+    width: 50px; 
+    height: 3px; 
+    background-color: #222; 
+    position: absolute;
+    top: 0; 
+    left: 50%; 
+    transform: translateX(-50%);
+}
+
+.sub_main h2+p {opacity: 0.6; }
+.sub_main p {padding: 15px 0;}
+
+/* 카테고리 박스 */
+.sub_mv .kategorie_box { position: absolute; left: 50%; transform: translateX(-50%) translateY(50%);; bottom: 0;   background: #f9f9f9; border: #999 1px solid; display: flex; align-items: stretch;}
+.sub_mv .kategorie_box .home {padding: 15px; width: 60px; border-right:  #999 1px solid; display: flex; align-items: center; justify-content: center}
+.sub_mv .kategorie_box .home a img {width: 20px;}
+
+.sub_mv .kategorie_box .level1 {border-right:  #999 1px solid; display: flex; align-items: center; width: 150px; padding-left: 15px;}
+.sub_mv .kategorie_box .level2 {border-right: #999 1px solid; display: flex; align-items: center; padding-left: 15px; width: 200px;}
+.sub_mv .kategorie_box .level3 {align-items: center; padding-left: 15px; width: 300px;}
+
+
+@media (max-width: 800px) {
+    .sub_mv .kategorie_box .home {padding: 10px; width: 50px;}
+    .sub_mv .kategorie_box .home a img {width: 15px;}
+    .sub_mv .kategorie_box .level1 {width: 150px;}
+    .sub_mv .kategorie_box .level2 {width: 180px;}
+    .sub_mv .kategorie_box .level3 {display: none;}
+}
+
+/* 회사소개 인포--------------------------------------- */
+.info_mv {
+    background: url(../images/sub_info_header.png) no-repeat center / cover; 
+    height: 30vh;
+}
+
+.img_1 {width: 500px;}
+
+.sub_info_main {text-align: center;}
+
+.sub_info_main .txt_1, .sub_info_main .txt_2, .sub_info_main .txt_7 {font-weight: 600; font-size: 2rem;} 
+
+.sub_info_main .img_2, .sub_info_main .img_3 {padding: 35px 0; width: 1000px;}
+
+.sub_info_main .txt_5 {font-weight: 600; font-size: 3rem; padding-top: 50px;}
+
+/* X카드 아카이브------------------------------------- */
+.archive_xcard_mv {
+    background: url(../images/sub_xcard_header.png) no-repeat center / cover; 
+    height: 30vh;
+}
+.archive_xcard_main .inner {display: grid; grid-template-columns: 30% 70%; gap: 50px;}
+
+.archive_xcard_main .inner .left_img {border-radius: 15px; overflow: hidden;}
+.archive_xcard_main .inner .left_img img {width: 100%;}
+
+.sub_main p.xcard_copy {font-size: 1.2rem; opacity: 0.5;}

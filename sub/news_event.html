@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>초여명</title>
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+
+     <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/jquery.fullPage.css">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/simplebar@latest/dist/simplebar.css"/>
+
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/sub.css">
+
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script defer src="https://unpkg.com/simplebar@latest/dist/simplebar.min.js"></script>
+    
+    <script defer src="../js/main.js"></script>
+</head>
+<body >
+    <div id="wrap">
+        <header id="header">
+            <div class="inner">
+                
+                <div class="logo">
+                    <h1>
+                        <a href="../index.html">
+                            <img src="../images/logo.png" alt="로고">
+                        </a>    
+                    </h1>
+                </div>
+
+                <nav>
+                    <ul class="gnb">
+                        <li><a href="info.html">회사소개</a></li>
+                        <li><a href="book.html">책</a></li>
+                        <li><a href="archive.html">자료실</a></li>
+                        <li><a href="news.html">소식</a></li>
+                        <li><a href="contact.html">문의</a></li>
+                    </ul>
+
+                    <ul class="sub_gnb">
+                        <li class="submenu-col">
+                            </li>
+                        <li class="submenu-col book">
+                            <ul class="book">
+                                <li><a href="book_bookinfo.html">작품소개</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col ">
+                            <ul class="archive">
+                                <li><a href="archive_source.html">지원자료</a></li>
+                                <li><a href="archive_xcard.html">X카드</a></li>
+                                <li><a href="archive_play.html">플레이세트</a></li>
+                                <li><a href="archive_errata.html">정오표</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col news">
+                            <ul class="news">
+                                <li><a href="news_event.html">행사</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu-col ">
+                            <ul class="contact">
+                                <li><a href="contact_guide.html">2차가이드라인</a></li>
+                                <li><a href="contact_ask.html">고객문의</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="utility">
+                    <div class="search">
+                        <button><img src="../images/search_icon.svg" alt="검색"></button>
+                    </div>
+                    <div class="shop">
+                        <a href="https://www.rpgstore.kr/" target="_blank" rel="noopener noreferrer"><img src="../images/store_icon.svg" alt="스토어">스토어</a>
+                    </div>
+                    <div class="hamburger-menu">
+                        <button class="hamburger-button">
+                            <span class="line"></span>
+                            <span class="line"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div id="search-overlay">
+            <div id="search-container">
+                <input type="text" placeholder="검색어를 입력하세요">
+            </div>
+        </div>
+
+        <div class="mobile-overlay"></div>
+
+        <aside class="mobile-menu">
+            <button class="menu-close-btn">&times;</button>
+            
+            <nav class="mobile-nav">
+                <ul class="mobile-gnb">
+                    <li><a href="info.html">회사소개</a></li>
+                    <li>
+                        <a href="book.html">책</a>
+                        <ul class="mobile-sub-gnb">
+                            <li><a href="book_bookinfo.html">작품소개</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="archive.html">자료실</a>
+                        <ul class="mobile-sub-gnb">
+                            <li><a href="archive_source.html">지원자료</a></li>
+                            <li><a href="archive_xcard.html">X카드</a></li>
+                            <li><a href="archive_play.html">플레이세트</a></li>
+                            <li><a href="archive_errata.html">정오표</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="news.html">소식</a>
+                        <ul class="mobile-sub-gnb">
+                            <li><a href="news_event.html">행사</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="contact.html">문의</a>
+                        <ul class="mobile-sub-gnb">
+                            <li><a href="contact_guide.html">2차가이드라인</a></li>
+                            <li><a href="contact_ask.html">고객문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="news_mv sub_mv">
+             <div class="kategorie_box">
+                 <div class="home"><a href="../main.html"><img src="../images/home.svg" alt="홈"></a></div>
+                 <div class="level1">
+                     <p>행사</p> </div>
+                 <div class="level2">
+                     <p></p> </div>
+                 <div class="level3"></div>
+             </div>
+        </div>
+
+        <div class="news_main sub_main">
+            <div class="inner">
+                    <ul>
+                        <li class="news_1">
+                            <div class="news_left">
+                                <img src="../images/news_1.jpg" alt="뉴스1">
+                            </div>
+                            <div class="news_right">
+                                <h2>초여명 컨벤션 2019</h2>
+                                <p></p>
+                            </div>
+                        </li>
+                    </ul>
+                        <li class="news_2">
+                            <div class="news_left">
+                                <img src="../images/news_2.jpg" alt="뉴스1">
+                            </div>
+                            <div class="news_right">
+                                <h2>제 1회 크툴루의 부름 시나리오 공모전</h2>
+                                <p></p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+        </div>
+
+        <footer id="footer">
+            <div class="inner">
+                <address>
+                    <ul>
+                        <li>서울특별시 중구 소공로 35 101-2004</li>
+                        <li>우편번호 04632</li>
+                        <li>전화번호 02-598-6394</li>
+                        <li>info@cympub.kr</li>
+                    </ul>
+                </address>
+                <div class="sns">
+                    <div class="twt">
+                        <a href="http://www.twitter.com/cympub" target="_blank">
+                            <img src="../images/twitter.svg" alt="sns">
+                        </a>
+                    </div>
+                    <div class="facebook">
+                        <a href="http://www.facebook.com/cympub" target="_blank">
+                            <img src="../images/facebook.svg" alt="sns">
+                        </a>
+                    </div>
+                </div>
+                <div class="copy">
+                    Copyright © 2025 도서출판 초여명
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

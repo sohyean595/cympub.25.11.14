@@ -1,0 +1,518 @@
+@charset "utf-8";
+
+
+:root {
+    --point-color: #D20000;
+}
+
+/* --- 공통 스타일 --- */
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    font-size: 1.6rem;
+    color: #222;
+    line-height: 1.5;
+    font-family: 'Paperozi', sans-serif;
+}
+
+.inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+span {
+    color: var(--point-color);
+}
+
+#wrap {
+    height: 100vh;
+    overflow-y: auto;
+}
+
+
+/* --- SimpleBar 스크롤바 --- */
+.simplebar-content-wrapper {
+    -webkit-overflow-scrolling: touch;
+}
+
+.simplebar-track.simplebar-vertical {
+    background: #ffe41a;
+    width: 10px;
+    border-radius: 10px;
+}
+
+.simplebar-scrollbar::before {
+    content: '';
+    background: linear-gradient(to bottom, #fc012e, #ff5e6c, #ffc3a0);
+    border-radius: 10px;
+    opacity: 1 !important;
+    transition: background 0.3s ease, opacity 0.3s ease;
+}
+
+.simplebar-scrollbar:hover::before {
+    background: linear-gradient(to bottom, #ffa362, #ffd8a0);
+    opacity: 1 !important;
+}
+
+.simplebar-scrollbar.simplebar-visible::before {
+    background: linear-gradient(to bottom, #fd4170, #ffb199);
+    opacity: 1 !important;
+}
+
+@media (max-width: 750px) {
+    .simplebar-track {
+        display: none !important;
+    }
+}
+
+/* --- 헤더 --- */
+#header {
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+    padding-top: 30px;
+}
+
+#header .inner {
+    max-width: 1550px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#header .inner .logo h1 a {
+    display: block;
+    width: 80px;
+}
+
+#header .inner .logo h1 a img {
+    width: 100%;
+}
+
+#header .inner nav {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+#header .inner .gnb {
+    display: flex;
+    gap: 50px;
+    color: #fff;
+    font-weight: 600;
+    background-color: #222;
+    padding: 15px 200px;
+    border-radius: 50px;
+    box-shadow: 0px 6px 12px rgba(255, 255, 255, 0.2);
+    position: relative;
+    align-items: center;
+    transition: border-radius 0.5s ease;
+}
+
+#header .inner .gnb.is-hovered {
+    border-radius: 50px 50px 0 0 !important;
+}
+
+#header .inner .gnb a:hover {
+    color: var(--point-color);
+    transition: 0.5s;
+}
+
+.sub_gnb {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #222;
+    padding: 30px 200px 50px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    box-sizing: border-box;
+    border-radius: 0 0 50px 50px;
+    color: #fff;
+    height: 130px;
+}
+
+.submenu-col {
+    display: flex;
+    flex-direction: column;
+}
+
+nav .sub_gnb li:nth-child(2) {
+    position: relative;
+}
+nav .sub_gnb li:nth-child(3) {
+    position: relative;
+}
+nav .sub_gnb li:nth-child(4) {
+    position: relative;
+}
+nav .sub_gnb li:nth-child(5) {
+    position: relative;
+}
+
+nav .sub_gnb li:nth-child(2) .book {
+    position: absolute;
+    top: -35px;
+    left: 90px;
+}
+nav .sub_gnb li:nth-child(3) .archive {
+    position: absolute;
+    top: -35px;
+    left: 165px;
+}
+nav .sub_gnb li:nth-child(4) .news {
+    position: absolute;
+    top: -35px;
+    left: 270px;
+}
+nav .sub_gnb li:nth-child(5) .contact {
+    position: absolute;
+    top: -35px;
+    left: 290px;
+    width: 150px;
+}
+
+nav .sub_gnb li ul {
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+nav .sub_gnb li ul li {
+    margin: 7px 0;
+}
+
+nav .sub_gnb li ul li a {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    padding-bottom: 5px;
+    z-index: 1; 
+}
+
+nav .sub_gnb li ul li a::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 0;
+    bottom: 5px; 
+    height: 35%;
+    background-color: red;
+    transition: width 0.3s ease-in-out, left 0.3s ease-in-out;
+    z-index: -1; 
+}
+
+nav .sub_gnb li ul li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+#header .inner .utility {
+    display: flex;
+    align-items: center;
+}
+
+#header .inner .utility .search button {
+    background: #222;
+    border-radius: 50%;
+    margin-right: 15px;
+    cursor: pointer;
+    box-shadow: 0px 6px 12px rgba(255, 255, 255, 0.2);
+    width: 44px; /* 높이와 동일하게 지정 */
+    height: 44px; /* 스토어, 햄버거 버튼과 높이 통일 */
+    border: none; /* button 태그 기본 테두리 제거 */
+    
+    /* 아이콘 중앙 정렬을 위한 Flex */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#header .inner .utility .search button img {
+    width: 20px
+}
+
+#header .inner .utility .shop a {
+    display: block;
+    background: #222;
+    color: #fff;
+    border-radius: 50px;
+    box-shadow: 0px 6px 12px rgba(255, 255, 255, 0.2);
+    /* ▼▼▼ [추가 및 수정] ▼▼▼ */
+    height: 44px; /* 버튼 높이 통일 */
+    padding: 0 20px; /* 세로 padding 제거, 가로 padding 유지 */
+
+    /* 아이콘/텍스트 세로 중앙 정렬 */
+    display: flex;
+    align-items: center;
+}
+
+#header .inner .utility .shop img {
+    background: #222;
+    margin-right: 10px;
+    height: 20px; 
+}
+
+@media(max-width: 1050px)  {
+  #header .inner nav {display: none;}
+}
+
+/* --- 검색 오버레이 --- */
+#search-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+#search-overlay.is-active {
+    visibility: visible;
+    opacity: 1;
+}
+
+#wrap.no-scroll .simplebar-content-wrapper {
+    overflow: hidden !important;
+}
+
+#search-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+#search-overlay.is-active #search-container {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    visibility: visible;
+}
+
+#search-container input {
+    width: 50vw;
+    max-width: 600px;
+    padding: 15px 25px;
+    font-size: 1.8rem;
+    font-family: 'Paperozi', sans-serif;
+    color: #222;
+    background-color: #fff;
+    border-radius: 50px;
+    border: 3px solid var(--point-color);
+    outline: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#search-container input::placeholder {
+    color: #999;
+}
+
+
+/* --- 햄버거 메뉴 스타일 --- */
+.hamburger-menu {
+    display: none;
+    margin-left: 15px; /* 검색 버튼과 동일하게 여백 설정 */
+}
+
+.hamburger-button {
+    background: #222; /* 검정색 배경 */
+    border: none; /* 기본 테두리 제거 */
+    border-radius: 50%; /* 동그라미 모양 */
+    width: 44px; /* 버튼의 너비 (조절 가능) */
+    height: 44px; /* 버튼의 높이 (조절 가능) */
+    display: flex; /* 내부 라인 정렬을 위해 flex 사용 */
+    flex-direction: column; /* 라인을 세로로 배치 */
+    justify-content: center; /* 라인들을 세로 중앙 정렬 */
+    align-items: center; /* 라인들을 가로 중앙 정렬 */
+    cursor: pointer;
+    box-shadow: 0px 6px 12px rgba(255, 255, 255, 0.2);
+    /* 필요하다면 패딩 추가 (예: padding: 10px;) */
+}
+
+.hamburger-button .line {
+    display: block;
+    width: 15px; /* 햄버거 라인의 너비 (조절 가능) */
+    height: 1px; /* 햄버거 라인의 두께 */
+    background-color: #fff; /* 흰색 라인 */
+    transition: all 0.3s ease-in-out; /* 부드러운 전환 효과 */
+}
+
+.hamburger-button .line:first-child {
+    margin-bottom: 6px; /* 두 라인 사이의 간격 (조절 가능) */
+}
+
+/* --- 햄버거 메뉴 반응형 크기 조절 (헤더 다른 버튼과 맞춰서) --- */
+@media (max-width: 850px) {
+
+    .hamburger-menu {
+        display: block;
+    }
+}
+
+/* 활성 상태 (JS로 제어) */
+.mobile-overlay.is-active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* --- 3. 모바일 메뉴 (오른쪽 패널) --- */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 80%; /* 화면의 80% */
+    max-width: 320px; /* 최대 너비는 320px로 제한 */
+    height: 100%;
+    background-color: #fff;
+    z-index: 1001; /* 오버레이보다 위에 */
+    box-shadow: -3px 0 10px rgba(0, 0, 0, 0.2);
+    
+    /* 기본 상태: 오른쪽 밖으로 숨김 */
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    
+    padding: 60px 0 30px; /* 닫기 버튼 공간 확보 */
+    overflow-y: auto; /* 메뉴가 길어지면 스크롤 */
+    box-sizing: border-box;
+}
+
+/* 활성 상태 (JS로 제어) */
+.mobile-menu.is-active {
+    transform: translateX(0);
+}
+
+
+/* --- 4. 닫기 버튼 (X) --- */
+.menu-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 3rem; /* X 크기 */
+    color: #333;
+    cursor: pointer;
+}
+
+
+/* --- 5. 메뉴 내부 링크 스타일 (이미지 참고) --- */
+.mobile-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-nav li {
+    border-bottom: 1px solid #eee;
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 18px 25px;
+    text-decoration: none;
+    color: #222;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+/* 서브메뉴 스타일 (들여쓰기) */
+.mobile-sub-gnb {
+    background-color: #f9f9f9; /* 서브메뉴 배경색 구분 */
+}
+
+.mobile-sub-gnb a {
+    padding-left: 40px; /* 들여쓰기 */
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: #444;
+}
+
+
+/* --- 푸터 --- */
+#footerdeco {
+    background: url(../images/footer_on_bg.png) no-repeat center / cover;
+    height: 10vh;
+}
+
+#footer {
+    background: #222;
+    color: #fff;
+    padding: 50px 0 50px 0;
+}
+
+#footer .inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #fff;
+    padding-top: 20px;
+}
+
+#footer .inner address {
+    opacity: 0.5;
+}
+
+#footer .inner .sns {
+    display: flex;
+    gap: 10px;
+    text-align: right;
+    align-self: flex-start;
+}
+#footer .inner .sns .twt {
+    width: 50px;
+}
+#footer .inner .sns .twt img {
+    width: 100%
+}
+#footer .inner .sns .facebook {
+    width: 50px;
+}
+#footer .inner .sns .facebook img {
+    width: 100%
+}
+
+#footer .inner .copy {
+    flex-basis: 100%;
+    margin-top: 20px;
+    opacity: 0.5;
+}
+
+@media (max-width: 800px) {
+    /* 화면 너비 800px 이하일 때 적용 */
+    #footer .inner address,
+    #footer .inner .copy {
+        font-size: 1.4rem; /* 기본 폰트 크기보다 약간 작게 설정 */
+    }
+}
+
+@media (max-width: 500px) {
+    /* 화면 너비 500px 이하일 때 적용 */
+    #footer .inner address,
+    #footer .inner .copy {
+        font-size: 1.3rem; 
+        text-align: center; 
+    }
+
+    #footer .inner {
+        justify-content: center; /* 콘텐츠 전체를 중앙으로 정렬 */
+    }
+
+    #footer .inner .sns {
+        /* SNS 아이콘도 전체 중앙 정렬에 맞춰 조정 */
+        width: 100%;
+        justify-content: center;
+        margin: 20px 0px;
+    }
+}
